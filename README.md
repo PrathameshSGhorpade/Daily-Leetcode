@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0283-move-zeroes) |
@@ -97,13 +98,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0733-flood-fill) |
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0733-flood-fill) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
