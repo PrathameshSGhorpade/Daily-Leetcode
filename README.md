@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0283-move-zeroes) |
+| [0542-01-matrix](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0542-01-matrix) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0713-subarray-product-less-than-k](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0733-flood-fill) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0053-maximum-subarray) |
+| [0542-01-matrix](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0542-01-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Queue
 |  |
@@ -105,12 +107,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0994-rotting-oranges) |
 ## Union-Find
