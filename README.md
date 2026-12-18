@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0918-maximum-sum-circular-subarray](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0994-rotting-oranges](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Hash Table
 |  |
@@ -105,11 +106,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
 | ------- |
