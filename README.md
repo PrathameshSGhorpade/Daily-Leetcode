@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0210-course-schedule-ii) |
 | [0733-flood-fill](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0785-is-graph-bipartite) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0210-course-schedule-ii) |
 | [0542-01-matrix](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0733-flood-fill) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0802-find-eventual-safe-states) |
@@ -145,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0802-find-eventual-safe-states) |
 ## Kosaraju's Algorithm
@@ -155,4 +159,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0802-find-eventual-safe-states) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
