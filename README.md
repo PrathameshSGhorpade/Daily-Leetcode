@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0041-first-missing-positive) |
 | [0076-minimum-window-substring](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0127-word-ladder) |
 | [0219-contains-duplicate-ii](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Prefix Sum
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0127-word-ladder) |
 ## Math
 |  |
 | ------- |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0210-course-schedule-ii) |
@@ -163,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/PrathameshSGhorpade/Daily-Leetcode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
